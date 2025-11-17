@@ -1,0 +1,8 @@
+{
+  "name": "German Language Tutor - Klaus",
+  "description": "An interactive AI-powered German language tutor. Practice vocabulary, learn colloquial phrases, and get your pronunciation evaluated through a conversational chat interface.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
